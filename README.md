@@ -10,8 +10,16 @@ analitycznej modelu oraz estymację parametrów i ocenę dopasowania.
 
 ### Z GitHuba
 
+Najpierw zainstaluj `remotes`, jeśli go jeszcze nie masz:
+
 ```r
-devtools::install_github("xxLejaqq/EconometRics")
+install.packages("remotes")
+```
+
+Następnie:
+
+```r
+remotes::install_github("xxLejaqq/EconometRics")
 library(EconometRics)
 ```
 
@@ -24,9 +32,10 @@ install.packages("EconometRics", repos = NULL, type = "source")
 library(EconometRics)
 ```
 
-Albo bez instalacji, w trakcie pracy:
+Albo bez instalacji, w trakcie pracy (wymaga pakietu `pkgload`):
 
 ```r
+install.packages("pkgload")
 pkgload::load_all("EconometRics")
 ```
 
