@@ -43,21 +43,6 @@ identify_model(x = x, y = y)
 estimate_parameters(x = x, y = y, typ = "Liniowy")
 ```
 
-Model trygonometryczny z jawnie podanym okresem:
-
-```r
-t <- 1:12
-energia <- c(301088, 290312, 285334, 292386, 286131, 266920,
-              250796, 233755, 263373, 274233, 278115, 291084)
-
-# porównanie konkurencyjnych postaci modelu
-identify_model(x = t, y = energia)
-
-# estymacja wybranego modelu; T = 12 wymusza okres roczny
-estimate_parameters(x = t, y = energia,
-                    typ = "Trygonometryczny", T = 12)
-```
-
 ## Funkcje
 
 | Funkcja | Opis |
