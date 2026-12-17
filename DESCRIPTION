@@ -1,0 +1,12 @@
+Package: EconometRics
+Type: Package
+Title: Narzędzia do Analizy Ekonometrycznej
+Version: 0.1.0
+Authors@R: person("Maja Maria", "Darczuk", role = c("aut", "cre"), email = "s102951@pollub.edu.pl")
+Description: Zestaw funkcji wspomagających analizę ekonometryczną:
+    dobór zmiennych objaśniających, identyfikację postaci analitycznej
+    modelu, estymację parametrów oraz ocenę dopasowania.
+License: GPL-3
+Encoding: UTF-8
+Imports: ggplot2, igraph
+Suggests: PBImisc
