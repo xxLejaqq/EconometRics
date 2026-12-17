@@ -1,0 +1,6 @@
+.Rhistory
+.RData
+Rplots.pdf
+*.tar.gz
+.Rproj.user/
+*.Rcheck/
