@@ -35,6 +35,17 @@ pkgload::load_all("EconometRics")
 ```r
 library(EconometRics)
 
+# przykład modelu liniowego
+x <- c(1, 2, 3, 4, 5, 6, 7, 8)
+y <- c(2.1, 4.0, 5.8, 8.2, 10.1, 11.9, 14.2, 15.8)
+
+identify_model(x = x, y = y)
+estimate_parameters(x = x, y = y, typ = "Liniowy")
+```
+
+Model trygonometryczny z jawnie podanym okresem:
+
+```r
 t <- 1:12
 energia <- c(301088, 290312, 285334, 292386, 286131, 266920,
               250796, 233755, 263373, 274233, 278115, 291084)
@@ -80,24 +91,27 @@ okres; przy `T = NULL` jest on wyznaczany automatycznie.
 
 ```
 EconometRics/
-  DESCRIPTION
-  NAMESPACE
-  README.md
-  R/
-    elimination_explanatory_vars.R    # metoda eliminacji zmiennych objaśniających
-    multiple_correlation_selection.R  # analiza współczynników korelacji wielorakiej
-    hellwig_selection.R               # metoda Hellwiga
-    graph_elimination.R               # metoda analizy grafu
-    identify_model.R                  # identify_model
-    estimate_parameters.R             # estimate_parameters
-  man/
-    EconometRics-package.Rd
-  inst/examples/
-    elimination_explanatory_vars_przyklad.R
-    multiple_correlation_selection_przyklad.R
-    hellwig_selection_przyklad.R
-    graph_elimination_przyklad.R
-    przyklad_modele.R                 # przykłady wywołań dla ośmiu postaci modelu
+├── DESCRIPTION
+├── NAMESPACE
+├── README.md
+├── .gitignore
+├── .gitattributes
+├── R/
+│   ├── elimination_explanatory_vars.R    # metoda eliminacji zmiennych objaśniających
+│   ├── multiple_correlation_selection.R  # analiza współczynników korelacji wielorakiej
+│   ├── hellwig_selection.R               # metoda Hellwiga
+│   ├── graph_elimination.R               # metoda analizy grafu
+│   ├── identify_model.R                  # identify_model
+│   └── estimate_parameters.R             # estimate_parameters
+├── man/
+│   └── EconometRics-package.Rd
+└── inst/
+    └── examples/
+        ├── elimination_explanatory_vars_przyklad.R
+        ├── multiple_correlation_selection_przyklad.R
+        ├── hellwig_selection_przyklad.R
+        ├── graph_elimination_przyklad.R
+        └── przyklad_modele.R             # przykłady wywołań dla ośmiu postaci modelu
 ```
 
 ## Uwagi
